@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>水鏡神社</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header class="site-header" id="top">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="水鏡神社 トップへ">
+      <svg viewBox="0 0 60 60" aria-hidden="true">
+        <circle cx="30" cy="30" r="28" fill="#10224a" stroke="#c9a24a" stroke-width="2" />
+        <circle cx="30" cy="30" r="23" fill="none" stroke="#c9a24a" stroke-width=".8" />
+        <g fill="#f3ead8" stroke="#c9a24a" stroke-width=".6">
+          <circle cx="30" cy="16" r="6.5" />
+          <circle cx="43.3" cy="25.7" r="6.5" />
+          <circle cx="38.2" cy="41.3" r="6.5" />
+          <circle cx="21.8" cy="41.3" r="6.5" />
+          <circle cx="16.7" cy="25.7" r="6.5" />
+        </g>
+        <circle cx="30" cy="30" r="5" fill="#c9a24a" />
+      </svg>
+      <span><b>水鏡神社</b><small>MIKAGAMI SHRINE</small></span>
+    </a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <a href="#about" style="--n:0">水鏡神社について</a>
+      <a href="#deity" style="--n:1">ご祭神・ご利益</a>
+      <a href="guide.html" style="--n:2">境内のご案内</a>
+      <a href="#goshuin" style="--n:3">御朱印のご案内</a>
+      <a href="events.html" style="--n:4">年間行事</a>
+      <a href="access.html" style="--n:5">アクセス</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="gnav"
+      aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-label="水鏡神社">
+    <div class="bg"><img src="images/hero.jpg" alt="木漏れ日の差す鳥居と拝殿" data-parallax="0.28"></div>
+    <div class="copy">
+      <h1 class="split" data-split data-base="300"><span class="line">水鏡に願いを。</span><span
+          class="line">心に、ひとすじの光を。</span></h1>
+      <p class="fade">熊本の豊かな杜に佇む、水と祈りの神社。<br>四季の移ろいを感じながら、静かなひとときを。<br>今日という日への感謝と、明日への願いを込めて。</p>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="下へスクロール"><svg viewBox="0 0 14 8" fill="none" stroke="#c9a24a"
+        stroke-width="1.6">
+        <path d="M1 1l6 6 6-6" />
+      </svg></a>
+  </section>
+  <span class="wave" aria-hidden="true" style="margin-top:-40px"><svg viewBox="0 0 1440 52" preserveAspectRatio="none">
+      <path d="M0 52V24C160 6 300 0 480 14s320 30 520 14 300-22 440-6v30z" fill="#f3ead8" />
+    </svg></span>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="txt">
+        <p class="eyebrow"><svg viewBox="0 0 24 24" fill="#c9a24a" aria-hidden="true">
+            <g>
+              <circle cx="12" cy="6" r="3.500" />
+              <circle cx="18" cy="11" r="3.500" />
+              <circle cx="16" cy="17.500" r="3.500" />
+              <circle cx="8" cy="17.500" r="3.500" />
+              <circle cx="6" cy="11" r="3.500" />
+            </g>
+            <circle cx="12" cy="12" r="2.200" fill="#f3ead8" />
+          </svg>水鏡神社について</p>
+        <h2 class="split" data-split>水と杜が紡ぐ、<br>千年の祈り。</h2>
+        <p>水鏡神社は、清らかな水が湧き出るこの地に創建されたと伝えられる神社です。境内に広がる静かな社と、澄み渡る水鏡の池。訪れる人々が自分自身と向き合える場所でありたい。その想いを、今も大切に受け継いでいます。</p>
+        <button class="btn navy" data-modal="about">詳しく見る <span aria-hidden="true">›</span></button>
+      </div>
+      <div class="photo"><img
+          src="images/about.jpg"
+          alt="苔むした石灯籠と拝殿" data-parallax="0.1"></div>
+      <aside class="deity" id="deity">
+        <svg class="crest" viewBox="0 0 28 28" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="14" cy="14" r="12" />
+          <circle cx="14" cy="14" r="8" stroke-width=".7" />
+          <circle cx="14" cy="14" r="2.500" fill="currentColor" />
+        </svg>
+        <h3>ご祭神・ご利益</h3>
+        <p class="lead">水の恵みを司る<br>神様</p>
+        <p class="kami"><span class="kami-label">主祭神</span><b>水波能売神</b><small>（みずはのめのかみ）</small></p>
+        <ul class="benefit">
+          <li><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+              <path d="M16 28S3 20 3 11a6.500 6.500 0 0 1 13-2 6.500 6.500 0 0 1 13 2c0 9-13 17-13 17z" />
+            </svg>良縁成就</li>
+          <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M16 28V14M16 14c0-5 3-8 9-8 0 6-3 9-9 8zM16 18c0-4-3-6-8-6 0 5 3 7 8 6z" />
+            </svg>心願成就</li>
+          <li><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+              <path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z" opacity=".9" />
+            </svg>厄除開運</li>
+          <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 11c4-4 6 4 12 0s8 4 12 0M4 18c4-4 6 4 12 0s8 4 12 0M4 25c4-4 6 4 12 0s8 4 12 0" />
+            </svg>心身清浄</li>
+        </ul>
+        <button class="btn" data-modal="deity">詳しく見る <span aria-hidden="true">›</span></button>
+      </aside>
+    </div>
+  </section>
+  <span class="wave" aria-hidden="true" style="background:#f3ead8"><svg viewBox="0 0 1440 52"
+      preserveAspectRatio="none">
+      <path d="M0 0h1440v20c-200 20-360 24-560 8S460 4 260 14 80 36 0 24z" fill="#f3ead8" />
+      <path d="M0 22c80 12 140-6 260-12s400 14 600 22 360 12 580-8v50H0z" fill="#10224a" />
+    </svg></span>
+
+  <!-- ================= GOSHUIN ================= -->
+  <section class="goshuin dark" id="goshuin">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">御朱印のご案内</p>
+        <h2 class="split" data-split>参拝の証に、<br>心に残る一枚を。</h2>
+        <p>水鏡神社では、四季折々の草花をモチーフにした、ここでしか出会えない御朱印をご用意しました。</p>
+        <a class="btn gold" href="goshuin.html" style="margin-top:22px">御朱印ギャラリーを見る <span
+            aria-hidden="true">›</span></a>
+      </div>
+      <div class="slider" id="slider" aria-roledescription="carousel" aria-label="御朱印ギャラリー">
+        <button class="arrow prev" aria-label="前へ"><svg viewBox="0 0 8 14" fill="none" stroke="currentColor"
+            stroke-width="1.800">
+            <path d="M7 1L1 7l6 6" />
+          </svg></button>
+        <div class="viewport" id="goshuin-list" tabindex="-1">
+          <div class="track" id="track" aria-live="off">
+            <div class="slide"><button data-modal="goshuin" data-title="春の桜御朱印" data-season="春（3月〜4月）"
+                data-text="桜の花びらと水の流れを描いた春限定の御朱印です。境内の桜が咲く頃に頒布いたします。" data-fee="初穂料 1,000円"><img
+                  src="images/goshuin2.jpg"
+                  alt="春の桜御朱印"></button></div>
+            <div class="slide"><button data-modal="goshuin" data-title="夏の水鏡御朱印" data-season="夏（6月〜8月）"
+                data-text="水面に映る空と睡蓮をイメージした、涼やかな夏の御朱印です。夏越祭の期間に頒布いたします。" data-fee="初穂料 1,000円"><img
+                  src="images/goshuin1.png"
+                  alt="夏の水鏡御朱印"></button></div>
+            <div class="slide"><button data-modal="goshuin" data-title="秋の紅葉御朱印" data-season="秋（10月〜11月）"
+                data-text="境内の紅葉を金彩であしらった、秋限定の御朱印です。秋季大祭にあわせて頒布いたします。" data-fee="初穂料 1,200円"><img
+                  src="images/goshuin3.jpg"
+                  alt="秋の紅葉御朱印"></button></div>
+            <div class="slide"><button data-modal="goshuin" data-title="冬の雪景色御朱印" data-season="冬（12月〜2月）"
+                data-text="雪をかぶった社と静かな池を描いた冬の御朱印です。大祓式から新年にかけて頒布いたします。" data-fee="初穂料 1,200円"><img
+                  src="images/goshuin4.jpg"
+                  alt="冬の雪景色御朱印"></button></div>
+            <div class="slide"><button data-modal="goshuin" data-title="通年の水鏡御朱印" data-season="通年"
+                data-text="水鏡神社の社名を墨書きした、基本の御朱印です。一年を通していつでもお受けいただけます。" data-fee="初穂料 500円"><img
+                  src="images/goshuin5.jpg"
+                  alt="通年の水鏡御朱印"></button></div>
+            <div class="slide"><button data-modal="goshuin" data-title="梅の初春御朱印" data-season="初春（1月〜2月）"
+                data-text="境内の梅の便りを待つ頃にお出しする、凛とした初春の御朱印です。" data-fee="初穂料 1,000円"><img
+                  src="images/goshuin6.jpg"
+                  alt="梅の初春御朱印"></button></div>
+          </div>
+        </div>
+        <button class="arrow next" aria-label="次へ"><svg viewBox="0 0 8 14" fill="none" stroke="currentColor"
+            stroke-width="1.800">
+            <path d="M1 1l6 6-6 6" />
+          </svg></button>
+        <div class="dots" id="dots"></div>
+        <div class="badge" aria-hidden="true">季節限定<br>御朱印も<br>ございます</div>
+      </div>
+    </div>
+  </section>
+  <span class="wave" aria-hidden="true" style="background:#f3ead8"><svg viewBox="0 0 1440 52"
+      preserveAspectRatio="none">
+      <rect width="1440" height="52" fill="#f3ead8" />
+      <path d="M0 0h1440v14c-220 18-380 20-560 4S470 0 270 10 70 30 0 20z" fill="#0a1630" opacity="0" />
+      <path d="M0 0h1440v22c-200-14-380-10-560 6S470 30 270 18 70 6 0 16z" fill="#0a1630" opacity="0" />
+      <path d="M0 0h1440v16c-180 16-360 22-560 10S480 8 280 18 80 34 0 24z" fill="#10224a" />
+    </svg></span>
+
+  <!-- ================= TILES ================= -->
+  <nav class="tiles" id="guide" aria-label="クイックリンク">
+    <ul>
+      <li><a href="guide.html">
+        <img src="images/guide.jpg"
+            alt="千本鳥居の参道"><span>境内のご案内<i aria-hidden="true">›</i></span></a></li>
+      <li><a href="events.html"><img
+            src="images/events.jpg"
+            alt="手水舎の竹筒"><span>年間行事<i aria-hidden="true">›</i></span></a></li>
+      <li><a href="news.html"><img
+            src="images/info.jpg"
+            alt="桜の花"><span>お知らせ<i aria-hidden="true">›</i></span></a></li>
+      <li><a href="access.html"><img
+            src="images/access.jpg"
+            alt="朱塗りの橋と城"><span>アクセス<i aria-hidden="true">›</i></span></a></li>
+    </ul>
+  </nav>
+
+  <!-- ================= EVENTS & ACCESS ================= -->
+  <section class="info">
+    <div class="wrap">
+      <article class="panel events" id="events">
+        <img class="bg"
+          src="images/events2.jpg"
+          alt="">
+        <p class="eyebrow"><svg viewBox="0 0 24 24" fill="#b8332a" aria-hidden="true">
+            <g>
+              <circle cx="12" cy="6" r="3.500" />
+              <circle cx="18" cy="11" r="3.500" />
+              <circle cx="16" cy="17.500" r="3.500" />
+              <circle cx="8" cy="17.500" r="3.500" />
+              <circle cx="6" cy="11" r="3.500" />
+            </g>
+          </svg>年間行事</p>
+        <h2>四季とともに受け継がれる祭事</h2>
+        <ul class="acc" data-accordion>
+          <li><button class="acc-btn" aria-expanded="false"><span class="d">1月1日</span><span class="n">歳旦祭</span><span
+                class="s">新年の平安と幸福を祈願</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>新しい年の始まりに、皇室の弥栄と国の平安、参拝の皆様の一年の幸福をお祈りします。祭典後は甘酒を振る舞います。</p>
+              </div>
+            </div>
+          </li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="d">3月下旬</span><span class="n">桜花祭</span><span
+                class="s">春の訪れを祝う祭典</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>池のほとりの桜が咲き始める頃に行う春の祭典です。水面に映る桜を眺めながら参拝できます。</p>
+              </div>
+            </div>
+          </li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="d">7月15日</span><span
+                class="n">夏越祈願祭</span><span class="s">無病息災を祈る神事</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>半年の穢れを祓い、夏を健やかに過ごせるよう祈ります。茅の輪くぐりを境内の鳥居前で行います。</p>
+              </div>
+            </div>
+          </li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="d">10月15日</span><span
+                class="n">秋季大祭</span><span class="s">秋の実りに感謝する祭典</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>一年で最も大きな祭典です。実りへの感謝を捧げ、夜には参道の灯籠に火が入ります。</p>
+              </div>
+            </div>
+          </li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="d">12月31日</span><span class="n">大祓式</span><span
+                class="s">一年の穢れを祓う神事</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>一年の罪や穢れを人形に託して祓い清め、清らかな心で新年を迎えます。</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <div class="more"><button class="btn" data-modal="events">詳しく見る <span aria-hidden="true">›</span></button></div>
+      </article>
+
+      <article class="panel access" id="access">
+        <img class="bg"
+          src="images/access2.jpg"
+          alt="">
+        <p class="eyebrow"><svg viewBox="0 0 14 18" width="16" fill="#b8332a" aria-hidden="true">
+            <path
+              d="M7 0a7 7 0 0 0-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 7 4.500a2.500 2.500 0 0 1 0 5z" />
+          </svg>水鏡神社へのご案内</p>
+        <h2>熊本の自然に包まれた、静かな社</h2>
+        <p class="lead">熊本の自然に包まれた、静かな社の中にある水鏡神社。日常から少し離れて、心穏やかな時間をお過ごしください。</p>
+        <dl class="dl">
+          <div>
+            <dt>所在地</dt>
+            <dd>熊本県熊本市 水鏡の杜 1-1</dd>
+          </div>
+          <div>
+            <dt>参拝時間</dt>
+            <dd>午前6時〜午後5時</dd>
+          </div>
+          <div>
+            <dt>御朱印授与時間</dt>
+            <dd>午前9時〜午後4時30分</dd>
+          </div>
+          <div>
+            <dt>駐車場</dt>
+            <dd>あり（無料・30台）</dd>
+          </div>
+        </dl>
+        <ul class="acc" data-accordion>
+          <li><button class="acc-btn" aria-expanded="false"><span class="n">電車・バスでお越しの方</span><i
+                class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>熊本駅から市電・バスを利用し、「水鏡の杜」停留所で下車、徒歩約5分です。</p>
+              </div>
+            </div>
+          </li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="n">お車でお越しの方</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>熊本ICから約20分です。無料駐車場（30台）をご利用いただけます。大祭の日は混み合います。</p>
+              </div>
+            </div>
+          </li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="n">参拝のご案内</span><i class="pm"></i></button>
+            <div class="acc-panel">
+              <div>
+                <p>鳥居の前で一礼し、手水舎で手と口を清めてから拝殿へお進みください。二礼二拍手一礼が作法です。</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <div class="more"><button class="btn" data-modal="access">詳しく見る <span aria-hidden="true">›</span></button></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 60 60" aria-hidden="true">
+        <circle cx="30" cy="30" r="28" fill="#10224a" stroke="#c9a24a" stroke-width="2" />
+        <circle cx="30" cy="30" r="23" fill="none" stroke="#c9a24a" stroke-width=".8" />
+        <g fill="#f3ead8" stroke="#c9a24a" stroke-width=".6">
+          <circle cx="30" cy="16" r="6.500" />
+          <circle cx="43.300" cy="25.700" r="6.500" />
+          <circle cx="38.200" cy="41.300" r="6.500" />
+          <circle cx="21.800" cy="41.300" r="6.500" />
+          <circle cx="16.700" cy="25.700" r="6.500" />
+        </g>
+        <circle cx="30" cy="30" r="5" fill="#c9a24a" />
+      </svg>
+      <span><b>水鏡神社</b><small>MIKAGAMI SHRINE</small></span>
+    </a>
+    <nav aria-label="フッターメニュー"><a href="#top">サイトマップ</a><a href="#top">プライバシーポリシー</a><a href="#top">お問い合わせ</a></nav>
+    <div class="sns">
+      <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="1.800">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.200" cy="6.800" r="1" fill="currentColor" />
+        </svg></a>
+      <a href="#top" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M17.800 3h3.100l-6.800 7.700L22 21h-6.200l-4.900-6.400L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z" />
+        </svg></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL ================= -->
+<dialog class="modal" id="modal" aria-labelledby="m-title">
+  <div class="modal-body" id="m-body">
+    <button class="m-close" id="m-close" aria-label="閉じる">×</button>
+    <div class="m-img"><img id="m-img" src="" alt=""></div>
+    <div class="m-text">
+      <p class="eyebrow" id="m-eyebrow"></p>
+      <h2 id="m-title"></h2>
+      <p id="m-desc"></p>
+      <dl id="m-meta"></dl>
+    </div>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

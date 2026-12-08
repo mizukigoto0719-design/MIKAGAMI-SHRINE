@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>年間行事 | 水鏡神社</title>
+<meta name="description" content="水鏡神社の年間行事（祭事）の一覧です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="水鏡神社 トップへ">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#10224a" stroke="#c9a24a" stroke-width="2" /><circle cx="30" cy="30" r="23" fill="none" stroke="#c9a24a" stroke-width=".8" /><g fill="#f3ead8" stroke="#c9a24a" stroke-width=".6"><circle cx="30" cy="16" r="6.5" /><circle cx="43.3" cy="25.7" r="6.5" /><circle cx="38.2" cy="41.3" r="6.5" /><circle cx="21.8" cy="41.3" r="6.5" /><circle cx="16.7" cy="25.7" r="6.5" /></g><circle cx="30" cy="30" r="5" fill="#c9a24a" /></svg>
+      <span><b>水鏡神社</b><small>MIKAGAMI SHRINE</small></span>
+    </a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <a href="index.html#about" style="--n:0">水鏡神社について</a>
+      <a href="index.html#deity" style="--n:1">ご祭神・ご利益</a>
+      <a href="guide.html" style="--n:2">境内のご案内</a>
+      <a href="goshuin.html" style="--n:3">御朱印のご案内</a>
+      <a href="events.html" aria-current="page" style="--n:4">年間行事</a>
+      <a href="access.html" style="--n:5">アクセス</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ================= PAGE HERO ================= -->
+  <section class="hero hero--page" aria-label="年間行事">
+    <div class="bg"><img src="images/events2.jpg" alt="" data-parallax="0.28"></div>
+    <div class="copy">
+      <nav class="crumb" aria-label="パンくず"><a href="index.html">ホーム</a><span aria-hidden="true">›</span><span>年間行事</span></nav>
+      <h1 class="split" data-split data-base="200">年間行事</h1>
+      <p class="fade">四季の移ろいとともに受け継がれてきた祭事をご紹介します。<br>ご参列は、どなたでもお気軽にどうぞ。</p>
+    </div>
+  </section>
+  <span class="wave" aria-hidden="true" style="margin-top:-40px"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path d="M0 52V24C160 6 300 0 480 14s320 30 520 14 300-22 440-6v30z" fill="#f3ead8" /></svg></span>
+
+  <section class="sec-washi page-sec">
+    <div class="wrap">
+      <header class="sec-head" data-reveal><p class="eyebrow"><svg viewBox="0 0 24 24" fill="#b8332a" aria-hidden="true"><g><circle cx="12" cy="6" r="3.500" /><circle cx="18" cy="11" r="3.500" /><circle cx="16" cy="17.500" r="3.500" /><circle cx="8" cy="17.500" r="3.500" /><circle cx="6" cy="11" r="3.500" /></g><circle cx="12" cy="12" r="2.200" fill="#f3ead8" /></svg>年間行事</p><h2>四季とともに受け継がれる祭事</h2><p class="sub">開催日時は変更になる場合があります。最新の情報は「お知らせ」をご確認ください。</p></header>
+      <div class="next-banner" id="next-event" hidden data-reveal>
+        <span class="tag">次の行事</span>
+        <span class="nx-title"></span>
+        <span class="nx-date"></span>
+        <span class="nx-days"></span>
+        <a href="#ev-1">一覧で見る</a>
+      </div>
+      <div class="tabs" role="group" aria-label="季節で絞り込む" data-target="events-list" data-count="events-count" data-unit="件" data-reveal>
+        <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+        <button type="button" data-filter="spring" aria-pressed="false">春</button>
+        <button type="button" data-filter="summer" aria-pressed="false">夏</button>
+        <button type="button" data-filter="autumn" aria-pressed="false">秋</button>
+        <button type="button" data-filter="winter" aria-pressed="false">冬</button>
+      </div>
+      <p class="g-count" id="events-count" aria-live="polite"></p>
+      <ul class="ev-list" id="events-list" data-reveal>
+        <li class="ev-row" id="ev-1" data-key="winter" data-md="01-01" data-name="歳旦祭" data-label="1月1日">
+          <div class="dt"><span class="m">1月</span><span class="d">1日</span></div>
+          <div><h3>歳旦祭<span class="season">冬</span></h3><p>新年の平安と幸福を祈願。新しい年の始まりに、皇室の弥栄と国の平安、参拝の皆様の一年の幸福をお祈りします。祭典後は甘酒を振る舞います。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 1月1日" data-title="歳旦祭" data-text="新しい年の始まりに、皇室の弥栄と国の平安、参拝の皆様の一年の幸福をお祈りします。祭典後は甘酒を振る舞います。" data-meta="日時|1月1日 午前10時;場所|拝殿;参列|どなたでもご参列いただけます">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+        <li class="ev-row" id="ev-2" data-key="winter" data-md="02-03" data-name="節分祭" data-label="2月3日">
+          <div class="dt"><span class="m">2月</span><span class="d">3日</span></div>
+          <div><h3>節分祭<span class="season">冬</span></h3><p>厄を祓い、福を招く。豆まきを行い、一年の厄を祓います。福豆の授与もございます。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 2月3日" data-title="節分祭" data-text="豆まきを行い、一年の厄を祓います。福豆の授与もございます。" data-meta="日時|2月3日 午後2時;場所|拝殿前;参列|どなたでもご参加いただけます">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+        <li class="ev-row" id="ev-3" data-key="spring" data-md="03-25" data-name="桜花祭" data-label="3月下旬">
+          <div class="dt"><span class="m">3月</span><span class="d">下旬</span></div>
+          <div><h3>桜花祭<span class="season">春</span></h3><p>春の訪れを祝う祭典。池のほとりの桜が咲き始める頃に行う春の祭典です。水面に映る桜を眺めながら参拝できます。春の桜御朱印の頒布もこの時期に始まります。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 3月下旬" data-title="桜花祭" data-text="池のほとりの桜が咲き始める頃に行う春の祭典です。水面に映る桜を眺めながら参拝できます。春の桜御朱印の頒布もこの時期に始まります。" data-meta="日時|3月下旬（桜の開花にあわせて決定）;場所|拝殿・桜の杜;ひとこと|開催日は決まり次第お知らせします">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+        <li class="ev-row" id="ev-4" data-key="summer" data-md="07-15" data-name="夏越祈願祭" data-label="7月15日">
+          <div class="dt"><span class="m">7月</span><span class="d">15日</span></div>
+          <div><h3>夏越祈願祭<span class="season">夏</span></h3><p>無病息災を祈る神事。半年の穢れを祓い、夏を健やかに過ごせるよう祈ります。茅の輪くぐりを境内の鳥居前で行います。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 7月15日" data-title="夏越祈願祭" data-text="半年の穢れを祓い、夏を健やかに過ごせるよう祈ります。茅の輪くぐりを境内の鳥居前で行います。" data-meta="日時|7月15日 午後6時;場所|拝殿・千本鳥居前;ひとこと|茅の輪は期間中、どなたでもくぐれます">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+        <li class="ev-row" id="ev-5" data-key="autumn" data-md="10-15" data-name="秋季大祭" data-label="10月15日">
+          <div class="dt"><span class="m">10月</span><span class="d">15日</span></div>
+          <div><h3>秋季大祭<span class="season">秋</span></h3><p>秋の実りに感謝する祭典。一年で最も大きな祭典です。実りへの感謝を捧げ、夜には参道の灯籠に火が入ります。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 10月15日" data-title="秋季大祭" data-text="一年で最も大きな祭典です。実りへの感謝を捧げ、夜には参道の灯籠に火が入ります。" data-meta="日時|10月15日 午前11時（灯籠は日没より）;場所|拝殿・灯籠の参道;ひとこと|駐車場が混み合います">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+        <li class="ev-row" id="ev-6" data-key="autumn" data-md="11-15" data-name="七五三詣" data-label="11月15日">
+          <div class="dt"><span class="m">11月</span><span class="d">15日</span></div>
+          <div><h3>七五三詣<span class="season">秋</span></h3><p>お子様の健やかな成長を祈る。三歳、五歳、七歳のお子様の健やかな成長をお祈りします。ご祈祷は事前のお申し込みがおすすめです。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 11月15日" data-title="七五三詣" data-text="三歳、五歳、七歳のお子様の健やかな成長をお祈りします。ご祈祷は事前のお申し込みがおすすめです。" data-meta="日時|11月15日前後の土日祝;場所|拝殿;ご祈祷|社務所にて受付">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+        <li class="ev-row" id="ev-7" data-key="winter" data-md="12-31" data-name="大祓式" data-label="12月31日">
+          <div class="dt"><span class="m">12月</span><span class="d">31日</span></div>
+          <div><h3>大祓式<span class="season">冬</span></h3><p>一年の穢れを祓う神事。一年の罪や穢れを人形に託して祓い清め、清らかな心で新年を迎えます。</p></div>
+          <button class="btn" data-modal="detail" data-eyebrow="年間行事 / 12月31日" data-title="大祓式" data-text="一年の罪や穢れを人形に託して祓い清め、清らかな心で新年を迎えます。" data-meta="日時|12月31日 午後4時;場所|拝殿;ひとこと|人形は社務所でお受けください">詳しく見る <span aria-hidden="true">›</span></button>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <span class="wave" aria-hidden="true" style="background:#f3ead8"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path d="M0 0h1440v20c-200 20-360 24-560 8S460 4 260 14 80 36 0 24z" fill="#f3ead8" /><path d="M0 22c80 12 140-6 260-12s400 14 600 22 360 12 580-8v50H0z" fill="#10224a" /></svg></span>
+  <section class="sec-navy guide-sec">
+    <div class="wrap">
+      <header class="sec-head" data-reveal><p class="eyebrow"><svg viewBox="0 0 24 24" fill="#b8332a" aria-hidden="true"><g><circle cx="12" cy="6" r="3.500" /><circle cx="18" cy="11" r="3.500" /><circle cx="16" cy="17.500" r="3.500" /><circle cx="8" cy="17.500" r="3.500" /><circle cx="6" cy="11" r="3.500" /></g><circle cx="12" cy="12" r="2.200" fill="#f3ead8" /></svg>ご祈祷のご案内</p><h2>祭事以外でもお受けできます</h2><p class="sub">厄除け、安産祈願、交通安全など、個別のご祈祷も承っております。</p></header>
+      <div class="faq" data-reveal>
+        <ul class="acc plain" data-accordion>
+          <li><button class="acc-btn" aria-expanded="false"><span class="n">ご祈祷の申込みはどこでできますか？</span><i class="pm"></i></button><div class="acc-panel"><div><p>社務所で受け付けています。受付時間は午前9時〜午後4時です。混雑する日は事前のご連絡をおすすめします。</p></div></div></li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="n">初穂料はいくらですか？</span><i class="pm"></i></button><div class="acc-panel"><div><p>ご祈祷の種類によって異なります。社務所にてご案内いたします。</p></div></div></li>
+          <li><button class="acc-btn" aria-expanded="false"><span class="n">祭典は見学できますか？</span><i class="pm"></i></button><div class="acc-panel"><div><p>参列・見学とも、どなたでもできます。拝殿内は撮影をご遠慮ください。</p></div></div></li>
+        </ul>
+      </div>
+      <div class="cta-row" data-reveal>
+        <a class="btn gold" href="news.html">お知らせを見る <span aria-hidden="true">›</span></a>
+        <a class="btn gold" href="access.html">アクセスを見る <span aria-hidden="true">›</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#10224a" stroke="#c9a24a" stroke-width="2" /><circle cx="30" cy="30" r="23" fill="none" stroke="#c9a24a" stroke-width=".8" /><g fill="#f3ead8" stroke="#c9a24a" stroke-width=".6"><circle cx="30" cy="16" r="6.5" /><circle cx="43.3" cy="25.7" r="6.5" /><circle cx="38.2" cy="41.3" r="6.5" /><circle cx="21.8" cy="41.3" r="6.5" /><circle cx="16.7" cy="25.7" r="6.5" /></g><circle cx="30" cy="30" r="5" fill="#c9a24a" /></svg>
+      <span><b>水鏡神社</b><small>MIKAGAMI SHRINE</small></span>
+    </a>
+    <nav aria-label="フッターメニュー"><a href="#top">サイトマップ</a><a href="#top">プライバシーポリシー</a><a href="#top">お問い合わせ</a></nav>
+    <div class="sns">
+      <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.200" cy="6.800" r="1" fill="currentColor" /></svg></a>
+      <a href="#top" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.800 3h3.100l-6.800 7.700L22 21h-6.200l-4.900-6.400L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z" /></svg></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL ================= -->
+<dialog class="modal" id="modal" aria-labelledby="m-title">
+  <div class="modal-body" id="m-body">
+    <button class="m-close" id="m-close" aria-label="閉じる">×</button>
+    <div class="m-img"><img id="m-img" src="" alt=""></div>
+    <div class="m-text">
+      <p class="eyebrow" id="m-eyebrow"></p>
+      <h2 id="m-title"></h2>
+      <p id="m-desc"></p>
+      <dl id="m-meta"></dl>
+    </div>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
